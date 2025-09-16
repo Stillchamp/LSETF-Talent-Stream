@@ -128,7 +128,7 @@ const rankApplicantShortlistFlow = ai.defineFlow(
   },
   async input => {
     const { output } = await rankApplicantShortlistPrompt(input);
-    return output!;
+    return output ?? [];
   }
 );
 
@@ -137,4 +137,3 @@ export async function rankApplicantShortlist(input: RankApplicantShortlistInput)
 }
 
 export type { ApplicantSchema };
-
